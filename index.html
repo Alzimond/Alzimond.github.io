@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-text="standard" data-width="standard">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal website of José Jeremías Valenzuela Morales, mathematician.">
+  <meta name="color-scheme" content="light dark">
+  <title>José Jeremías Valenzuela Morales — Mathematician</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="profile-utils.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" data-ui="skip" href="#article-content">Jump to content</a>
+  <div class="reading-header" id="reading-header" hidden>
+    <button class="icon-button contents-trigger" aria-label="Toggle the table of contents" aria-controls="contents-panel" aria-expanded="false" title="Table of contents"><span class="list-icon" aria-hidden="true"></span></button>
+    <a href="#top" id="reading-name">José Jeremías Valenzuela Morales</a>
+
+  </div>
+
+  <div class="page-layout" id="top">
+    <aside class="contents-slot" aria-label="Contents sidebar">
+      <nav id="contents-panel" class="contents-panel" aria-label="Contents">
+        <div class="panel-heading"><strong data-ui="contents">Contents</strong><button id="toc-pin" class="small-button">hide</button></div>
+        <div id="contents-list"></div>
+      </nav>
+    </aside>
+
+    <main id="main-content">
+      <header class="titlebar">
+        <button class="icon-button contents-trigger" id="title-contents" aria-label="Toggle the table of contents" aria-controls="contents-panel" aria-expanded="false" title="Table of contents"><span class="list-icon" aria-hidden="true"></span></button>
+        <h1 id="page-title">José Jeremías Valenzuela Morales</h1>
+      </header>
+
+
+
+      <div class="site-subtitle"><span id="site-subtitle">Un Matemático de Xalapa</span><button class="appearance-trigger icon-button" aria-label="Show appearance settings" data-action="appearance" title="Appearance">Aa</button></div>
+      <article class="article-body" id="article-content" aria-labelledby="page-title" tabindex="-1"></article>
+      <footer class="page-footer"><p id="footer-note"></p></footer>
+    </main>
+
+    <aside class="appearance-slot" aria-label="Appearance sidebar">
+      <div id="appearance-panel" class="appearance-panel">
+        <div class="panel-heading"><strong data-ui="appearance">Appearance</strong><button class="small-button" id="appearance-hide">hide</button></div>
+        <fieldset><legend data-ui="text">Text</legend><label><input type="radio" name="text" value="small"><span data-ui="small">Small</span></label><label><input type="radio" name="text" value="standard" checked><span data-ui="standard">Standard</span></label><label><input type="radio" name="text" value="large"><span data-ui="large">Large</span></label></fieldset>
+        <fieldset><legend data-ui="width">Width</legend><label><input type="radio" name="width" value="standard" checked><span data-ui="standard">Standard</span></label><label><input type="radio" name="width" value="wide"><span data-ui="wide">Wide</span></label></fieldset>
+        <fieldset><legend data-ui="color">Color</legend><label><input type="radio" name="theme" value="automatic"><span data-ui="automatic">Automatic</span></label><label><input type="radio" name="theme" value="light" checked><span data-ui="light">Light</span></label><label><input type="radio" name="theme" value="dark"><span data-ui="dark">Dark</span></label></fieldset>
+      </div>
+    </aside>
+  </div>
+
+  <div class="reference-preview" id="reference-preview" role="tooltip" hidden></div>
+
+
+
+  <dialog class="image-dialog" id="image-dialog" aria-label="Portrait viewer"><button class="icon-button close-dialog" aria-label="Close portrait">×</button><img id="full-portrait" src="assets/portrait.jpg" alt=""><p id="full-caption"></p></dialog>
+  <noscript><div class="noscript-notice">Enable JavaScript to display the article.</div></noscript>
+</body>
+</html>
