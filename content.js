@@ -58,7 +58,7 @@ window.WIKI_PROFILE = {
     {
       "id": "cv",
       "title": "CV",
-      "html": "<p>You can find my full CV <a href='assets/cv.pdf'>here</a>.</p>"
+      "html": "<p>You can find my full CV <a href='assets/cv.pdf'>here</a>.</p>",
       "subsections": [
         {
           "id": "awards",
