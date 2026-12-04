@@ -58,7 +58,7 @@ window.WIKI_PROFILE = {
     {
       "id": "cv",
       "title": "CV",
-      "html": "</p><p>You can download my full CV <a href=\"https://logicon.mx/2026/10/09/logicon-2027-eng/\">here</a>.</a>",
+      "html": "</p><p>You can download my full CV <a href=\"https://github.com/Alzimond/Alzimond.github.io/blob/main/CValenzuela-10.pdf\">here</a>.</a>",
       "subsections": [
         {
           "id": "awards",
